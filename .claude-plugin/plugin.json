@@ -1,0 +1,21 @@
+{
+  "name": "allgoodinsp",
+  "displayName": "AllGoodInsp",
+  "version": "0.1.0",
+  "description": "Ground AI web design in curated real-site references. Search 900+ hand-reviewed sites, synthesize 2-5 into a ready-to-save DESIGN.md (tokens, CSS variables, motion, section structure, do's and don'ts), then verify output against it.",
+  "author": {
+    "name": "AllGoodInsp",
+    "url": "https://allgoodinsp.com"
+  },
+  "homepage": "https://allgoodinsp.com/docs/mcp",
+  "keywords": [
+    "design",
+    "web-design",
+    "design-references",
+    "design-system",
+    "DESIGN.md",
+    "frontend"
+  ],
+  "repository": "https://github.com/SawadaGoki/allgoodinsp-claude-plugin",
+  "license": "MIT"
+}

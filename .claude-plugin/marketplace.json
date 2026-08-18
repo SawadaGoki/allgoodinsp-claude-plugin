@@ -1,0 +1,14 @@
+{
+  "name": "allgoodinsp",
+  "owner": {
+    "name": "AllGoodInsp",
+    "url": "https://allgoodinsp.com"
+  },
+  "plugins": [
+    {
+      "name": "allgoodinsp",
+      "source": "./",
+      "description": "Ground AI web design in curated real-site references: search 900+ hand-reviewed sites, synthesize a ready-to-save DESIGN.md, verify output against it."
+    }
+  ]
+}

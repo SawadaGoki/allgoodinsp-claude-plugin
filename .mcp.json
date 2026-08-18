@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "allgoodinsp": {
+      "type": "http",
+      "url": "https://mcp.allgoodinsp.com/"
+    }
+  }
+}
